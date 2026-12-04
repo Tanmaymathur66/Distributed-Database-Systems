@@ -1,4 +1,6 @@
-# AI-Assisted Database Fragmentation: PHF and DHF
+# Distributed Database Systems
+
+AI-Assisted Database Fragmentation: PHF and DHF
 
 ## 1. Project Overview
 
